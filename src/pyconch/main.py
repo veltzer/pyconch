@@ -2,7 +2,6 @@
 main entry point to the program
 """
 
-
 from prompt_toolkit.application import Application
 from prompt_toolkit.layout import Layout
 from ptterm import Terminal
@@ -19,9 +18,7 @@ def term():
         application.exit()
 
     application = Application(
-        layout=Layout(
-            container=Terminal(done_callback=done)
-        ),
+        layout=Layout(container=Terminal(done_callback=done)),
         full_screen=True,
     )
     application.run()
